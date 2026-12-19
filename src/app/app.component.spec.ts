@@ -25,10 +25,10 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'store-app' title`, () => {
+  it(`should have the 'Plutonea | Billing & Invoicing' title`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('store-app');
+    expect(app.title).toEqual('Plutonea | Billing & Invoicing');
   });
 
   it('should render title', () => {

@@ -13,7 +13,7 @@ import { LoadingOverlayComponent } from './Component/loading-overlay/loading-ove
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'store-app';
+  title = 'Plutonea | Billing & Invoicing';
 
   constructor(
     private matIconRegistry: MatIconRegistry,
