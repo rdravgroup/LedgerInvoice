@@ -30,7 +30,7 @@ export class AiChatComponent implements AfterViewChecked, OnDestroy {
     {
       id: crypto.randomUUID(),
       sender: 'assistant',
-      text: 'Hi, I am your CodeXClear ERP assistant. Ask me about invoices, customers, products, ledger, payments, purchases, reports, or access issues.',
+      text: 'Hi, I am your Plutonea ERP assistant. Ask me about invoices, customers, products, ledger, payments, purchases, reports, or access issues.',
       timestamp: new Date()
     }
   ];
